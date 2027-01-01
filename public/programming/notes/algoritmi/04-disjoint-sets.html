@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="algoritmi.html">Algoritmi</a> &gt;
 </p>
-<div id="outline-container-orgc8c5b0c" class="outline-2">
-<h2 id="orgc8c5b0c">Disjoint Sets</h2>
-<div class="outline-text-2" id="text-orgc8c5b0c">
+<div id="outline-container-orgd6d5a96" class="outline-2">
+<h2 id="orgd6d5a96">Disjoint Sets</h2>
+<div class="outline-text-2" id="text-orgd6d5a96">
 <p>
 API:
 </p>
@@ -103,9 +103,9 @@ stesso rappresentante. Questo ha una complessità di \(O(n)+m\) volte
 \(merge()\).
 </p>
 </div>
-<div id="outline-container-org78d5728" class="outline-3">
-<h3 id="org78d5728">Implementazione su liste</h3>
-<div class="outline-text-3" id="text-org78d5728">
+<div id="outline-container-org1c2fee8" class="outline-3">
+<h3 id="org1c2fee8">Implementazione su liste</h3>
+<div class="outline-text-3" id="text-org1c2fee8">
 <p>
 Possiamo implementare disjoint sets in modo tale che ogni insieme
 viene rappresentato da una lista concatenata, dove il primo elemento
@@ -120,9 +120,9 @@ stesso.
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbece539" class="outline-3">
-<h3 id="orgbece539">Implementazione su alberi</h3>
-<div class="outline-text-3" id="text-orgbece539">
+<div id="outline-container-org38a0cac" class="outline-3">
+<h3 id="org38a0cac">Implementazione su alberi</h3>
+<div class="outline-text-3" id="text-org38a0cac">
 <p>
 Possiamo implementare disjoint sets in modo tale che ogni insieme
 viene rappresentato da un albero, dove la radice e' il rappresentante
@@ -136,9 +136,9 @@ padre. Senza ribilanciare l'albero al merge, vale:
 </ul>
 </div>
 </div>
-<div id="outline-container-org53ce595" class="outline-3">
-<h3 id="org53ce595">Euristiche</h3>
-<div class="outline-text-3" id="text-org53ce595">
+<div id="outline-container-orgb317dfa" class="outline-3">
+<h3 id="orgb317dfa">Euristiche</h3>
+<div class="outline-text-3" id="text-orgb317dfa">
 <p>
 Le tecniche euristiche vengono utilizzate per trovare una soluzione
 approssimata, qualora i metodi classici falliscano nel trovare una
@@ -156,9 +156,9 @@ Possiamo applicare tre euristiche nel caso degli insiemi disgiunti:
 <li>Rango + Compressione dei Cammini</li>
 </ul>
 </div>
-<div id="outline-container-org19f28ef" class="outline-4">
-<h4 id="org19f28ef">Euristica sul peso (Liste)</h4>
-<div class="outline-text-4" id="text-org19f28ef">
+<div id="outline-container-org7bb9804" class="outline-4">
+<h4 id="org7bb9804">Euristica sul peso (Liste)</h4>
+<div class="outline-text-4" id="text-org7bb9804">
 <p>
 Durante la \(merge()\) si aggancia la lista più' corta a quella più
 lunga, salvandosi la lunghezza della lista. E' possibile dimostrare
@@ -166,9 +166,9 @@ che il costo di \(merge()\) e' limitato superiormente da \(O(logn)\).
 </p>
 </div>
 </div>
-<div id="outline-container-orgeb4cbda" class="outline-4">
-<h4 id="orgeb4cbda">Euristica del rango (Alberi)</h4>
-<div class="outline-text-4" id="text-orgeb4cbda">
+<div id="outline-container-orgf794fd5" class="outline-4">
+<h4 id="orgf794fd5">Euristica del rango (Alberi)</h4>
+<div class="outline-text-4" id="text-orgf794fd5">
 <p>
 Ogni nodo \(x\) mantiene informazioni sul proprio rango ossia l'altezza
 tra \(x\) e la foglia più bassa discendente da \(x\). Quando facciamo
@@ -184,18 +184,18 @@ piccolo di \(log(n)\) dunque l'operazione \(find(x)\) ha costo \(O(logn)\).
 </p>
 </div>
 </div>
-<div id="outline-container-org0348e82" class="outline-4">
-<h4 id="org0348e82">Euristica della compressione dei cammini (Alberi)</h4>
-<div class="outline-text-4" id="text-org0348e82">
+<div id="outline-container-org604ea02" class="outline-4">
+<h4 id="org604ea02">Euristica della compressione dei cammini (Alberi)</h4>
+<div class="outline-text-4" id="text-org604ea02">
 <p>
 L'albero viene "appiattito" in modo che ricerche successive di \(x\)
 siano svolte in \(O(1)\).
 </p>
 </div>
 </div>
-<div id="outline-container-org9042cac" class="outline-4">
-<h4 id="org9042cac">Rango + compressione dei cammini</h4>
-<div class="outline-text-4" id="text-org9042cac">
+<div id="outline-container-org2800cde" class="outline-4">
+<h4 id="org2800cde">Rango + compressione dei cammini</h4>
+<div class="outline-text-4" id="text-org2800cde">
 <p>
 Se applichiamo entrambe le ultime due euristiche, vale che il rango
 non e' più l'altezza del nodo, ma il limite superiore all'altezza del
