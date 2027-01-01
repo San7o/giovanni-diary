@@ -75,17 +75,17 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-orge0135a3" class="outline-2">
-<h2 id="orge0135a3">Deep Generative Models</h2>
-<div class="outline-text-2" id="text-orge0135a3">
+<div id="outline-container-org30118ce" class="outline-2">
+<h2 id="org30118ce">Deep Generative Models</h2>
+<div class="outline-text-2" id="text-org30118ce">
 </div>
-<div id="outline-container-org337e41c" class="outline-3">
-<h3 id="org337e41c">Definitions</h3>
-<div class="outline-text-3" id="text-org337e41c">
+<div id="outline-container-orgc562ea1" class="outline-3">
+<h3 id="orgc562ea1">Definitions</h3>
+<div class="outline-text-3" id="text-orgc562ea1">
 </div>
-<div id="outline-container-org0ea324f" class="outline-4">
-<h4 id="org0ea324f">Generative Models</h4>
-<div class="outline-text-4" id="text-org0ea324f">
+<div id="outline-container-org9dc561b" class="outline-4">
+<h4 id="org9dc561b">Generative Models</h4>
+<div class="outline-text-4" id="text-org9dc561b">
 <p>
 <span class="underline">Generative models</span> are statistical models of the data distribution
 \(p_X\) or \(p_{XY}\), depending on the availability of target data, where
@@ -93,9 +93,9 @@
 </p>
 </div>
 </div>
-<div id="outline-container-orgd29137b" class="outline-4">
-<h4 id="orgd29137b">Discriminative models</h4>
-<div class="outline-text-4" id="text-orgd29137b">
+<div id="outline-container-orgce4cc98" class="outline-4">
+<h4 id="orgce4cc98">Discriminative models</h4>
+<div class="outline-text-4" id="text-orgce4cc98">
 <p>
 <span class="underline">Discriminative models</span> are statistical models of the conditional
 distribution \(p_{Y|X}\).
@@ -112,9 +112,9 @@ model via Bayes rule but not viceversa.
 </div>
 </div>
 </div>
-<div id="outline-container-orge3dcfc2" class="outline-3">
-<h3 id="orge3dcfc2">Density Estimation</h3>
-<div class="outline-text-3" id="text-orge3dcfc2">
+<div id="outline-container-org8c536e7" class="outline-3">
+<h3 id="org8c536e7">Density Estimation</h3>
+<div class="outline-text-3" id="text-org8c536e7">
 <p>
 Explicit problem: Find a probability distribution \(f\in \Delta (Z)\)
 that fits the data, where \(z\in Z\) is sampled from an unknown data
@@ -147,9 +147,9 @@ hypothesis \(q*\in H\) that best fits the data distributed according to
 \[q*\in arg\ min\ d_{q\in H}(p_{data}, q)\]
 </p>
 </div>
-<div id="outline-container-orga9e758c" class="outline-4">
-<h4 id="orga9e758c">KL-Divergence</h4>
-<div class="outline-text-4" id="text-orga9e758c">
+<div id="outline-container-org098b325" class="outline-4">
+<h4 id="org098b325">KL-Divergence</h4>
+<div class="outline-text-4" id="text-org098b325">
 <p>
 Before continuing, it is worth taking some time to study KL-divergence
 since we will use this later. The Kullback–Leibler divergence, denoted
@@ -170,9 +170,9 @@ distribution, the KL-divergence is \(0\).
 </p>
 </div>
 </div>
-<div id="outline-container-orga945860" class="outline-4">
-<h4 id="orga945860">Jensen's Inequality</h4>
-<div class="outline-text-4" id="text-orga945860">
+<div id="outline-container-org576f65b" class="outline-4">
+<h4 id="org576f65b">Jensen's Inequality</h4>
+<div class="outline-text-4" id="text-org576f65b">
 <p>
 Jensen's inequality generalizes the definition of convex function as a
 function that satisfies the following inequality:
@@ -196,9 +196,9 @@ where \(\phi\) is a convex function.
 </div>
 </div>
 </div>
-<div id="outline-container-org15fdf3c" class="outline-3">
-<h3 id="org15fdf3c">Autoencoders</h3>
-<div class="outline-text-3" id="text-org15fdf3c">
+<div id="outline-container-orgacddc7f" class="outline-3">
+<h3 id="orgacddc7f">Autoencoders</h3>
+<div class="outline-text-3" id="text-orgacddc7f">
 <p>
 The basic idea behind autoencoders is to encode information (as in
 compress) automatically, hence the name. Autoencoders are neural
@@ -217,9 +217,9 @@ smaller latent space where another neural network can be connected to.
 </p>
 </div>
 </div>
-<div id="outline-container-org02349cd" class="outline-3">
-<h3 id="org02349cd">Variational AutoEncoders (VAE)</h3>
-<div class="outline-text-3" id="text-org02349cd">
+<div id="outline-container-org6c084bb" class="outline-3">
+<h3 id="org6c084bb">Variational AutoEncoders (VAE)</h3>
+<div class="outline-text-3" id="text-org6c084bb">
 <p>
 Variational Autoencoders add a "probabilistic spin" to traditional
 Autoencoders by finding a probability distribution in the latent space
@@ -302,9 +302,9 @@ both the encoder and decoder to minimize the difference.
 </p>
 </div>
 </div>
-<div id="outline-container-orgaf71c95" class="outline-3">
-<h3 id="orgaf71c95">Issues with VAE</h3>
-<div class="outline-text-3" id="text-orgaf71c95">
+<div id="outline-container-orgf7a3367" class="outline-3">
+<h3 id="orgf7a3367">Issues with VAE</h3>
+<div class="outline-text-3" id="text-orgf7a3367">
 <p>
 The problem with this approach is underfitting, since at initial
 stages the regularizer is too strong and tends to annihilate the model
@@ -318,9 +318,9 @@ Autoencoders. It produces images that are high quality by leveraging a
 <span class="underline">discrete latent space</span>.
 </p>
 </div>
-<div id="outline-container-orgf9e4f4c" class="outline-4">
-<h4 id="orgf9e4f4c">Conditional VAE</h4>
-<div class="outline-text-4" id="text-orgf9e4f4c">
+<div id="outline-container-org7f40696" class="outline-4">
+<h4 id="org7f40696">Conditional VAE</h4>
+<div class="outline-text-4" id="text-org7f40696">
 <p>
 Variatonal Auto Encoders do not need lables. Conditional VAE are a
 variation of VAE that accept labels.
@@ -344,9 +344,9 @@ Define priors conditioned on side information \(p_{\omega}(\omega |y)\).
 </div>
 </div>
 </div>
-<div id="outline-container-orgb1ba73f" class="outline-3">
-<h3 id="orgb1ba73f">Generative Adversial Networks (GAN)</h3>
-<div class="outline-text-3" id="text-orgb1ba73f">
+<div id="outline-container-org085f8e9" class="outline-3">
+<h3 id="org085f8e9">Generative Adversial Networks (GAN)</h3>
+<div class="outline-text-3" id="text-org085f8e9">
 <p>
 VAE are able to find explicit densities, GAN enables the possibility
 to find implicit ones.

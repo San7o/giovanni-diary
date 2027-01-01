@@ -43,9 +43,9 @@
 <p>
 <a href="../../index.html">Giovanni's Diary</a> &gt; <a href="../../subjects.html">Subjects</a> &gt; <a href="../programming.html">Programming</a> &gt; <a href="linux.html">Linux</a> &gt; <a href="notes.html">Notes</a> &gt;
 </p>
-<div id="outline-container-orgcf83298" class="outline-2">
-<h2 id="orgcf83298">Optimize power consumption on Linux</h2>
-<div class="outline-text-2" id="text-orgcf83298">
+<div id="outline-container-orgce93819" class="outline-2">
+<h2 id="orgce93819">Optimize power consumption on Linux</h2>
+<div class="outline-text-2" id="text-orgce93819">
 <p>
 This documents contains notes regarding my efforts to increase
 battery life on my Linux laptop[s]. I don't use my laptop for
@@ -61,9 +61,9 @@ me know by sending me an email at <a href="mailto:giovanni.santini@proton.me">gi
 me on Mastodon <a href="https://mastodon.social/@santo7">@santo7@mastodon.social</a>.
 </p>
 </div>
-<div id="outline-container-orga9197c2" class="outline-4">
-<h4 id="orga9197c2">Index</h4>
-<div class="outline-text-4" id="text-orga9197c2">
+<div id="outline-container-org340c5a7" class="outline-4">
+<h4 id="org340c5a7">Index</h4>
+<div class="outline-text-4" id="text-org340c5a7">
 <ul class="org-ul">
 <li>ACPI Specification</li>
 <li>Linux's ACPI</li>
@@ -92,9 +92,9 @@ me on Mastodon <a href="https://mastodon.social/@santo7">@santo7@mastodon.social
 </ul>
 </div>
 </div>
-<div id="outline-container-org27f6b44" class="outline-4">
-<h4 id="org27f6b44">ACPI Specification</h4>
-<div class="outline-text-4" id="text-org27f6b44">
+<div id="outline-container-org3cae0ba" class="outline-4">
+<h4 id="org3cae0ba">ACPI Specification</h4>
+<div class="outline-text-4" id="text-org3cae0ba">
 <p>
 Before tinkering with your system, you should have a decent
 understanding of how the operating system works in the context of
@@ -142,9 +142,9 @@ storage&#x2026;).
 </p>
 </div>
 </div>
-<div id="outline-container-org0758d4e" class="outline-4">
-<h4 id="org0758d4e">Linux's ACPI</h4>
-<div class="outline-text-4" id="text-org0758d4e">
+<div id="outline-container-org9e5d15e" class="outline-4">
+<h4 id="org9e5d15e">Linux's ACPI</h4>
+<div class="outline-text-4" id="text-org9e5d15e">
 <p>
 An overview of the Linux's ACPI implementation can be found <a href="https://www.kernel.org/doc/ols/2005/ols2005v1-pages-59-76.pdf">here</a>.
 Briefly, it is composed of an OS Service Layer which abstracts the
@@ -173,9 +173,9 @@ implement.
 </p>
 </div>
 </div>
-<div id="outline-container-org5c04928" class="outline-4">
-<h4 id="org5c04928">Understand what consumes the most</h4>
-<div class="outline-text-4" id="text-org5c04928">
+<div id="outline-container-orgf720365" class="outline-4">
+<h4 id="orgf720365">Understand what consumes the most</h4>
+<div class="outline-text-4" id="text-orgf720365">
 <p>
 While you may try to thinker with configuration files and settings
 following common heuristics (such as "less processes = less power
@@ -195,8 +195,8 @@ what you can get greately depends on what your hardware provides.
 </p>
 </div>
 <ul class="org-ul">
-<li><a id="org8827771"></a>Powertop<br />
-<div class="outline-text-5" id="text-org8827771">
+<li><a id="org462ee6f"></a>Powertop<br />
+<div class="outline-text-5" id="text-org462ee6f">
 <p>
 A general tool that works well is <a href="https://linux.die.net/man/8/powertop">powertop</a> which will give you
 per-process power consumption and information about CPU states,
@@ -214,8 +214,8 @@ between logs, and so on.
 </p>
 </div>
 </li>
-<li><a id="org4e73cd1"></a>Iotop<br />
-<div class="outline-text-5" id="text-org4e73cd1">
+<li><a id="orgfc8d8b1"></a>Iotop<br />
+<div class="outline-text-5" id="text-orgfc8d8b1">
 <p>
 Another useful tool is <a href="https://www.man7.org/linux/man-pages/man8/iotop.8.html">iotop</a> which will give you information about
 disk usage. Even though this does not directly list power
@@ -229,8 +229,8 @@ later we'll see an option in BTRFS that improves performance.
 </p>
 </div>
 </li>
-<li><a id="org86f0ffe"></a>Plot CPU power usage<br />
-<div class="outline-text-5" id="text-org86f0ffe">
+<li><a id="orgcea68fb"></a>Plot CPU power usage<br />
+<div class="outline-text-5" id="text-orgcea68fb">
 <p>
 To evaluate a change in your system, you can log and graph different
 statistics and compare changes. The following script records CPU power
@@ -318,7 +318,7 @@ plot <span style="color: #79a8ff;">"power_log.csv"</span> using 1:2 with lines t
 
 
 
-<div id="org12ac13d" class="figure">
+<div id="org9600266" class="figure">
 <p><img src="../../ephemeris/images/gnuplot-power.jpeg" alt="gnuplot-power.jpeg" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 1: </span>Gnuplot output</p>
@@ -398,9 +398,9 @@ And you need to add this to the <code>prometheus.yaml</code> file:
 </li>
 </ul>
 </div>
-<div id="outline-container-org6dc56ad" class="outline-4">
-<h4 id="org6dc56ad">Save yourself time: TLP</h4>
-<div class="outline-text-4" id="text-org6dc56ad">
+<div id="outline-container-orge0d40e9" class="outline-4">
+<h4 id="orge0d40e9">Save yourself time: TLP</h4>
+<div class="outline-text-4" id="text-orge0d40e9">
 <p>
 To save yourself some time configuring your system, you can use <a href="https://linrunner.de/tlp/introduction.html">TLP</a>
 (or any similar tool) which automatically configures the kernel with
@@ -435,9 +435,9 @@ There are plenty of utilities like this, use them at your own risk.
 </p>
 </div>
 </div>
-<div id="outline-container-org53999de" class="outline-4">
-<h4 id="org53999de">Kernel Settings</h4>
-<div class="outline-text-4" id="text-org53999de">
+<div id="outline-container-org1650eb5" class="outline-4">
+<h4 id="org1650eb5">Kernel Settings</h4>
+<div class="outline-text-4" id="text-org1650eb5">
 <p>
 There are many settings you can tune on linux, which will mostly
 depend on your hardware and drivers. A decent list can be found in the
@@ -516,8 +516,8 @@ the settings, <code>tlp.conf</code> is a good place to start.
 </p>
 </div>
 <ul class="org-ul">
-<li><a id="org5243eb3"></a>Frequency Scaling<br />
-<div class="outline-text-5" id="text-org5243eb3">
+<li><a id="org1bc49d4"></a>Frequency Scaling<br />
+<div class="outline-text-5" id="text-org1bc49d4">
 <p>
 You can choose a frequency scaling governor to manage throttling.
 This will dynamically change the clock's frequency and voltage
@@ -536,8 +536,8 @@ powersave in tlp's settings (which is the default setting).
 </p>
 </div>
 </li>
-<li><a id="org8aae29b"></a>Maximum charge level<br />
-<div class="outline-text-5" id="text-org8aae29b">
+<li><a id="org0ea145f"></a>Maximum charge level<br />
+<div class="outline-text-5" id="text-org0ea145f">
 <p>
 To increase battery life, it is recommended to reduce the maximum
 charge level below 100% and prevent the charging process to happen for
@@ -551,8 +551,8 @@ laptops (like my HP one) this is not supported and the command
 </p>
 </div>
 </li>
-<li><a id="org375a956"></a>Omit Scheduling-Clock ticks for idle CPUs<br />
-<div class="outline-text-5" id="text-org375a956">
+<li><a id="orgece1eb7"></a>Omit Scheduling-Clock ticks for idle CPUs<br />
+<div class="outline-text-5" id="text-orgece1eb7">
 <p>
 If you are doing mostly lightweight work with long idle periods, you
 can limit the scheduling-clock interrupt to prevent waking up some
@@ -574,8 +574,8 @@ CONFIG_HZ_100=y
 </div>
 </div>
 </li>
-<li><a id="org7577b54"></a>Disable Atime in BTRFS<br />
-<div class="outline-text-5" id="text-org7577b54">
+<li><a id="org8ef4c20"></a>Disable Atime in BTRFS<br />
+<div class="outline-text-5" id="text-org8ef4c20">
 <p>
 BTRFS is a popular filesystem. A part of its design is the CoW
 (Copy on Write) where a certain file would get copied in another
@@ -608,8 +608,8 @@ keep this in mind.
 </p>
 </div>
 </li>
-<li><a id="orge244f2e"></a>Kernel Flags<br />
-<div class="outline-text-5" id="text-orge244f2e">
+<li><a id="org828ebc9"></a>Kernel Flags<br />
+<div class="outline-text-5" id="text-org828ebc9">
 <p>
 You can add the following kernel flags when booting your system:
 </p>
@@ -633,17 +633,17 @@ redrawing.</li>
 </li>
 </ul>
 </div>
-<div id="outline-container-orgd3c2a97" class="outline-4">
-<h4 id="orgd3c2a97">Helpful tips</h4>
-<div class="outline-text-4" id="text-orgd3c2a97">
+<div id="outline-container-org3c10110" class="outline-4">
+<h4 id="org3c10110">Helpful tips</h4>
+<div class="outline-text-4" id="text-org3c10110">
 <p>
 Here is a list of other helpful things that will make your operating
 system lighter and more efficient.
 </p>
 </div>
 <ul class="org-ul">
-<li><a id="org35d99a9"></a>Light graphical session<br />
-<div class="outline-text-5" id="text-org35d99a9">
+<li><a id="orgb8668d0"></a>Light graphical session<br />
+<div class="outline-text-5" id="text-orgb8668d0">
 <p>
 If you are using a graphical environment, chances are that you do not
 need a full blown desktop environment to manage the position of your
@@ -663,8 +663,8 @@ are the best.
 </p>
 </div>
 </li>
-<li><a id="orge351be4"></a>Have less background processes running<br />
-<div class="outline-text-5" id="text-orge351be4">
+<li><a id="orgdfb1bf4"></a>Have less background processes running<br />
+<div class="outline-text-5" id="text-orgdfb1bf4">
 <p>
 If you are using a linux distribution instead of compiling your system
 on your own, chances are that the maintainers of said distribution
@@ -687,8 +687,8 @@ daemons, etc&#x2026;
 </p>
 </div>
 </li>
-<li><a id="org459088a"></a>Lower the backlight<br />
-<div class="outline-text-5" id="text-org459088a">
+<li><a id="orgd745011"></a>Lower the backlight<br />
+<div class="outline-text-5" id="text-orgd745011">
 <p>
 Lower the backlight of your laptop as much as you are comfortable
 with.
@@ -697,9 +697,9 @@ with.
 </li>
 </ul>
 </div>
-<div id="outline-container-org5f68b40" class="outline-4">
-<h4 id="org5f68b40">Conclusions</h4>
-<div class="outline-text-4" id="text-org5f68b40">
+<div id="outline-container-org670bea9" class="outline-4">
+<h4 id="org670bea9">Conclusions</h4>
+<div class="outline-text-4" id="text-org670bea9">
 <p>
 I hope you learned something new from this article. I will keep this
 updated with new information I gain overtime, if you have any

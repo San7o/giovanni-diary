@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-org46ddb26" class="outline-2">
-<h2 id="org46ddb26">Clustering</h2>
-<div class="outline-text-2" id="text-org46ddb26">
+<div id="outline-container-orgdb11d12" class="outline-2">
+<h2 id="orgdb11d12">Clustering</h2>
+<div class="outline-text-2" id="text-orgdb11d12">
 <p>
 Given unlabeled data, we want to group them into clusters. The first
 thing to think about is how should these clusters be represented. We
@@ -101,9 +101,9 @@ belongs to exactly one cluster, and <span class="underline">soft clustering</spa
 can belong to more than one cluster (probabilistic).
 </p>
 </div>
-<div id="outline-container-org6b9df3b" class="outline-3">
-<h3 id="org6b9df3b">K-means clustering</h3>
-<div class="outline-text-3" id="text-org6b9df3b">
+<div id="outline-container-org868eccb" class="outline-3">
+<h3 id="org868eccb">K-means clustering</h3>
+<div class="outline-text-3" id="text-org868eccb">
 <p>
 First, we are assuming that we know the number of clusters. This is a
 strong assumption to make and may be impossible for some problems. Our
@@ -123,9 +123,9 @@ minimum. We can think of \(u_k\) as the center of a cluster \(C\).
 <li>the <span class="underline">centroid</span> is computed with \(u_j = \mathbb{E}_{c\in C}[x\in C] = \frac{1}{|C_j|}\sum_{i\in C_j} x_i\)</li>
 </ul>
 </div>
-<div id="outline-container-orgdb0f200" class="outline-4">
-<h4 id="orgdb0f200">The algorithm</h4>
-<div class="outline-text-4" id="text-orgdb0f200">
+<div id="outline-container-orgb1bf6cf" class="outline-4">
+<h4 id="orgb1bf6cf">The algorithm</h4>
+<div class="outline-text-4" id="text-orgb1bf6cf">
 <p>
 ```
 Initialization: Use some initialization strategy to get
@@ -152,9 +152,9 @@ The algorithm is guaranteed to converge, but not to find the global minimum.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb9c0148" class="outline-4">
-<h4 id="orgb9c0148">Initial Centroid Selection</h4>
-<div class="outline-text-4" id="text-orgb9c0148">
+<div id="outline-container-orgf6f2b0b" class="outline-4">
+<h4 id="orgf6f2b0b">Initial Centroid Selection</h4>
+<div class="outline-text-4" id="text-orgf6f2b0b">
 <ul class="org-ul">
 <li>random selection</li>
 <li>points least similar to any existing center</li>
@@ -162,9 +162,9 @@ The algorithm is guaranteed to converge, but not to find the global minimum.
 </ul>
 </div>
 </div>
-<div id="outline-container-org4c09d90" class="outline-4">
-<h4 id="org4c09d90">Running time</h4>
-<div class="outline-text-4" id="text-org4c09d90">
+<div id="outline-container-org870aace" class="outline-4">
+<h4 id="org870aace">Running time</h4>
+<div class="outline-text-4" id="text-org870aace">
 <ul class="org-ul">
 <li>assignment: \(O(kn)\) time</li>
 <li>centroid computation: \(O(n)\) time</li>
@@ -177,9 +177,9 @@ In this case, euclidian distance is not the best so we use <span class="underlin
 </div>
 </div>
 </div>
-<div id="outline-container-orgc021e6c" class="outline-3">
-<h3 id="orgc021e6c">Expectation Maximization</h3>
-<div class="outline-text-3" id="text-orgc021e6c">
+<div id="outline-container-org905d17c" class="outline-3">
+<h3 id="org905d17c">Expectation Maximization</h3>
+<div class="outline-text-3" id="text-org905d17c">
 <p>
 If we restrain our problem by assuming that the clusters are formed as
 a mixture of Gaussians (elliptical data) and we assign data to a
@@ -213,9 +213,9 @@ Intuitively, each iteration of Expectation Maximization increases the likelihood
 </p>
 </div>
 </div>
-<div id="outline-container-orgcbb8eca" class="outline-3">
-<h3 id="orgcbb8eca">Spectral Clustering</h3>
-<div class="outline-text-3" id="text-orgcbb8eca">
+<div id="outline-container-org0467f4d" class="outline-3">
+<h3 id="org0467f4d">Spectral Clustering</h3>
+<div class="outline-text-3" id="text-org0467f4d">
 <p>
 In case of non-gaussian data, we can use a technique called <span class="underline">spectral
 clustering</span> where we group points based on links in a graph.
@@ -239,9 +239,9 @@ continuous domain and become a generalized eigenvalue problem.
 </p>
 </div>
 </div>
-<div id="outline-container-org9722bcc" class="outline-3">
-<h3 id="org9722bcc">Hierarchical Clustering</h3>
-<div class="outline-text-3" id="text-org9722bcc">
+<div id="outline-container-orgedf243c" class="outline-3">
+<h3 id="orgedf243c">Hierarchical Clustering</h3>
+<div class="outline-text-3" id="text-orgedf243c">
 <p>
 We are interested in producing a set of nested clusters organized as a
 hierarchical tree, also called <span class="underline">dendrogram</span>.
