@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-org38f588e" class="outline-2">
-<h2 id="org38f588e">The K-nearest neighbor algorithm</h2>
-<div class="outline-text-2" id="text-org38f588e">
+<div id="outline-container-orga29c4cd" class="outline-2">
+<h2 id="orga29c4cd">The K-nearest neighbor algorithm</h2>
+<div class="outline-text-2" id="text-orga29c4cd">
 <p>
 In this chapter we will discuss our first supervised learning
 algorithm: <span class="underline">K-nearest neighbors</span>, aka <span class="underline">K-NN</span>. Remember that supervised
@@ -125,18 +125,18 @@ An example speudocode:
 </pre>
 </div>
 </div>
-<div id="outline-container-org3b64488" class="outline-3">
-<h3 id="org3b64488">How do we measure distance?</h3>
-<div class="outline-text-3" id="text-org3b64488">
+<div id="outline-container-org8bf7263" class="outline-3">
+<h3 id="org8bf7263">How do we measure distance?</h3>
+<div class="outline-text-3" id="text-org8bf7263">
 <p>
 Measuring distance / similarity is a domain-specific problem and there
 are many different alternatives. We will now see different methods to
 model distance.
 </p>
 </div>
-<div id="outline-container-orgb8c7324" class="outline-4">
-<h4 id="orgb8c7324">Euclidean distance</h4>
-<div class="outline-text-4" id="text-orgb8c7324">
+<div id="outline-container-orgbe2221f" class="outline-4">
+<h4 id="orgbe2221f">Euclidean distance</h4>
+<div class="outline-text-4" id="text-orgbe2221f">
 <p>
 Euclidean distance is measured in \(n\) dimensions with the formula:
 </p>
@@ -175,9 +175,9 @@ the mean is 0 and the standard deviation from the mean is 1.
 </ul>
 </div>
 </div>
-<div id="outline-container-orgdb4894c" class="outline-4">
-<h4 id="orgdb4894c">Manhatthan Distance</h4>
-<div class="outline-text-4" id="text-orgdb4894c">
+<div id="outline-container-org10a10d0" class="outline-4">
+<h4 id="org10a10d0">Manhatthan Distance</h4>
+<div class="outline-text-4" id="text-org10a10d0">
 <p>
 The Manhatthan distance is used to find the distance of two paths in a
 grid, it was originally invented for the city o Manatthan
@@ -188,9 +188,9 @@ grid, it was originally invented for the city o Manatthan
 </p>
 </div>
 </div>
-<div id="outline-container-org2146a68" class="outline-4">
-<h4 id="org2146a68">Checysher Distance</h4>
-<div class="outline-text-4" id="text-org2146a68">
+<div id="outline-container-org441c1db" class="outline-4">
+<h4 id="org441c1db">Checysher Distance</h4>
+<div class="outline-text-4" id="text-org441c1db">
 <p>
 The checkysher distance is useful to calculate distances in the chess
 board, in particular the number of moved of the kind to reach a
@@ -202,9 +202,9 @@ certain square.
 </p>
 </div>
 </div>
-<div id="outline-container-org60c620d" class="outline-4">
-<h4 id="org60c620d">Minkowsky distance</h4>
-<div class="outline-text-4" id="text-org60c620d">
+<div id="outline-container-org8a15aa0" class="outline-4">
+<h4 id="org8a15aa0">Minkowsky distance</h4>
+<div class="outline-text-4" id="text-org8a15aa0">
 <p>
 All the three aforementioned distances can be generalized with the
 following formula (Minkowsky Distance) also called $p$-norm or
@@ -230,9 +230,9 @@ don't tend to shrink the weights enough.
 </p>
 </div>
 </div>
-<div id="outline-container-orga66ceca" class="outline-4">
-<h4 id="orga66ceca">Cosine Similarity</h4>
-<div class="outline-text-4" id="text-orga66ceca">
+<div id="outline-container-orgfae5aa4" class="outline-4">
+<h4 id="orgfae5aa4">Cosine Similarity</h4>
+<div class="outline-text-4" id="text-orgfae5aa4">
 <p>
 Given two different vectors \(d_1\) and \(d_2\), we can find the cosine
 \(cos\) with the formula:
@@ -268,9 +268,9 @@ independently of the length of the documents.
 </div>
 </div>
 </div>
-<div id="outline-container-orga1e787c" class="outline-3">
-<h3 id="orga1e787c">Decision Boundaries</h3>
-<div class="outline-text-3" id="text-orga1e787c">
+<div id="outline-container-orgd8f4188" class="outline-3">
+<h3 id="orgd8f4188">Decision Boundaries</h3>
+<div class="outline-text-3" id="text-orgd8f4188">
 <p>
 The KNN algorithm can be thought of as assigning a label to an object
 withing the space enclosed by a <span class="underline">decision boundary</span>. Decision
@@ -278,9 +278,9 @@ boundaries are places in the features space where the classification
 of a point / example changes.
 </p>
 </div>
-<div id="outline-container-org5018e9b" class="outline-4">
-<h4 id="org5018e9b">Voronoi Diagram / Partitioning</h4>
-<div class="outline-text-4" id="text-org5018e9b">
+<div id="outline-container-orgf4abfb0" class="outline-4">
+<h4 id="orgf4abfb0">Voronoi Diagram / Partitioning</h4>
+<div class="outline-text-4" id="text-orgf4abfb0">
 <p>
 A Voronoi diagram describes the areas that are nearest to any given
 point, given a set of data where each line segment is equidistant
@@ -299,9 +299,9 @@ of the Voronoi diagram for the training data.
 </div>
 </div>
 </div>
-<div id="outline-container-org3806694" class="outline-3">
-<h3 id="org3806694">Choosing K</h3>
-<div class="outline-text-3" id="text-org3806694">
+<div id="outline-container-org08cedd7" class="outline-3">
+<h3 id="org08cedd7">Choosing K</h3>
+<div class="outline-text-3" id="text-org08cedd7">
 <p>
 Some techniques to pick \(k\) include:
 </p>
@@ -318,9 +318,9 @@ In general, bugger values of \(k\) give a smoother decision boundary.
 </p>
 </div>
 </div>
-<div id="outline-container-org8e8d8f9" class="outline-3">
-<h3 id="org8e8d8f9">Lazy Learner vs Eager Learner</h3>
-<div class="outline-text-3" id="text-org8e8d8f9">
+<div id="outline-container-org87fdf7d" class="outline-3">
+<h3 id="org87fdf7d">Lazy Learner vs Eager Learner</h3>
+<div class="outline-text-3" id="text-org87fdf7d">
 <p>
 k-NN belongs to the class of lazy learning algorithms.
 </p>
@@ -338,9 +338,9 @@ This means that k-NN is not really fast during inference, but no training is req
 </p>
 </div>
 </div>
-<div id="outline-container-org2098685" class="outline-3">
-<h3 id="org2098685">Curse of Dimensionality</h3>
-<div class="outline-text-3" id="text-org2098685">
+<div id="outline-container-org866df9f" class="outline-3">
+<h3 id="org866df9f">Curse of Dimensionality</h3>
+<div class="outline-text-3" id="text-org866df9f">
 <p>
 There is a big problem in high dimensional data that may degrade the
 performance of the algorithm. That is, in high dimensions almost all
@@ -369,9 +369,9 @@ it requires points to be close in every dimension.
 </p>
 </div>
 </div>
-<div id="outline-container-org767dbe8" class="outline-3">
-<h3 id="org767dbe8">Computational Cost</h3>
-<div class="outline-text-3" id="text-org767dbe8">
+<div id="outline-container-org782d0bb" class="outline-3">
+<h3 id="org782d0bb">Computational Cost</h3>
+<div class="outline-text-3" id="text-org782d0bb">
 <ul class="org-ul">
 <li>Linear algorithm (no preprocessing) is \(O(kN)\) to compute the
 distance for all N datapoints</li>
