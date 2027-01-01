@@ -75,17 +75,17 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="algoritmi.html">Algoritmi</a> &gt;
 </p>
-<div id="outline-container-org1a073a5" class="outline-2">
-<h2 id="org1a073a5">Flow Network</h2>
-<div class="outline-text-2" id="text-org1a073a5">
+<div id="outline-container-org6f885f3" class="outline-2">
+<h2 id="org6f885f3">Flow Network</h2>
+<div class="outline-text-2" id="text-org6f885f3">
 </div>
-<div id="outline-container-org4a788be" class="outline-3">
-<h3 id="org4a788be">Definizioni</h3>
-<div class="outline-text-3" id="text-org4a788be">
+<div id="outline-container-org42ab293" class="outline-3">
+<h3 id="org42ab293">Definizioni</h3>
+<div class="outline-text-3" id="text-org42ab293">
 </div>
-<div id="outline-container-org36604d9" class="outline-4">
-<h4 id="org36604d9">Rete di flusso</h4>
-<div class="outline-text-4" id="text-org36604d9">
+<div id="outline-container-orgfa4d3fd" class="outline-4">
+<h4 id="orgfa4d3fd">Rete di flusso</h4>
+<div class="outline-text-4" id="text-orgfa4d3fd">
 <p>
 Una <b><b>rete di flusso</b></b> \(G=(V, E, s, t, c)\) e' data da:
 </p>
@@ -105,9 +105,9 @@ al pozzo attraversando il nodo \(x\). Altrimenti questo nodo ci e'
 </p>
 </div>
 </div>
-<div id="outline-container-org4b544cd" class="outline-4">
-<h4 id="org4b544cd">Flusso</h4>
-<div class="outline-text-4" id="text-org4b544cd">
+<div id="outline-container-orgd54e990" class="outline-4">
+<h4 id="orgd54e990">Flusso</h4>
+<div class="outline-text-4" id="text-orgd54e990">
 <p>
 Un <b><b>flusso</b></b> in \(G\) e' una funzione \(f:V\times V \rightarrow
 \mathbb{R}\) che soddisfa le seguenti proprietà:
@@ -120,9 +120,9 @@ Un <b><b>flusso</b></b> in \(G\) e' una funzione \(f:V\times V \rightarrow
 </ul>
 </div>
 </div>
-<div id="outline-container-org827ca87" class="outline-4">
-<h4 id="org827ca87">Valore di un flusso</h4>
-<div class="outline-text-4" id="text-org827ca87">
+<div id="outline-container-org9e01984" class="outline-4">
+<h4 id="org9e01984">Valore di un flusso</h4>
+<div class="outline-text-4" id="text-org9e01984">
 <p>
 IL <b><b>valore di un flusso</b></b> \(f\) e' definito come:
 </p>
@@ -137,9 +137,9 @@ ovvero come la quantità di flusso uscente da \(s\).
 </div>
 </div>
 </div>
-<div id="outline-container-org7e729b4" class="outline-3">
-<h3 id="org7e729b4">Problema</h3>
-<div class="outline-text-3" id="text-org7e729b4">
+<div id="outline-container-org85c0144" class="outline-3">
+<h3 id="org85c0144">Problema</h3>
+<div class="outline-text-3" id="text-org85c0144">
 <p>
 Data una rete \(G=(V, E, s, t, c)\), trovare un flusso che abbia valore
 massimo fra tutti i flussi associabili alla rete.
@@ -156,9 +156,9 @@ ogni flusso deve passare per questo taglio, che agisce come "collo di
 bottiglia".
 </p>
 </div>
-<div id="outline-container-orgd266fd2" class="outline-4">
-<h4 id="orgd266fd2">Algoritmo</h4>
-<div class="outline-text-4" id="text-orgd266fd2">
+<div id="outline-container-org9560675" class="outline-4">
+<h4 id="org9560675">Algoritmo</h4>
+<div class="outline-text-4" id="text-org9560675">
 <p>
 Si memorizza un flusso corrente \(f\), inizialmente nullo.
 Si ripetono le operazioni seguenti:
@@ -176,9 +176,9 @@ fino a quando non e' più possibile trovare un flusso positivo \(g\).
 </p>
 </div>
 </div>
-<div id="outline-container-org1235782" class="outline-4">
-<h4 id="org1235782">Flusso Nullo</h4>
-<div class="outline-text-4" id="text-org1235782">
+<div id="outline-container-org8d5f20b" class="outline-4">
+<h4 id="org8d5f20b">Flusso Nullo</h4>
+<div class="outline-text-4" id="text-org8d5f20b">
 <p>
 Definiamo <b><b>flusso nullo</b></b> la funzione \(f_0:V\times V \rightarrow \mathbb{R}^{\ge 0}\) tale che:
 </p>
@@ -188,9 +188,9 @@ Definiamo <b><b>flusso nullo</b></b> la funzione \(f_0:V\times V \rightarrow \ma
 </p>
 </div>
 </div>
-<div id="outline-container-org083e872" class="outline-4">
-<h4 id="org083e872">Flusso Somma</h4>
-<div class="outline-text-4" id="text-org083e872">
+<div id="outline-container-org68e66b4" class="outline-4">
+<h4 id="org68e66b4">Flusso Somma</h4>
+<div class="outline-text-4" id="text-org68e66b4">
 <p>
 Per ogni coppia di flussi \(f_1\) e \(f_2\) in \(G\), definiamo il <b><b>flusso
 somma</b></b> \(g=f_1+f_2\) come il flusso tale che:
@@ -201,9 +201,9 @@ somma</b></b> \(g=f_1+f_2\) come il flusso tale che:
 </p>
 </div>
 </div>
-<div id="outline-container-orgc012c8f" class="outline-4">
-<h4 id="orgc012c8f">Capacita' residua</h4>
-<div class="outline-text-4" id="text-orgc012c8f">
+<div id="outline-container-org003d46e" class="outline-4">
+<h4 id="org003d46e">Capacita' residua</h4>
+<div class="outline-text-4" id="text-org003d46e">
 <p>
 Definiamo <b><b>capacita' residua</b></b> di un flusso \(f\) in una rete \(G=(V, E,
 s, t, c)\) una funzione \(c_f:V\times V \rightarrow \mathbb{R}^{\ge 0}\)
@@ -215,9 +215,9 @@ tale che:
 </p>
 </div>
 </div>
-<div id="outline-container-orgfde907a" class="outline-4">
-<h4 id="orgfde907a">Rete residua</h4>
-<div class="outline-text-4" id="text-orgfde907a">
+<div id="outline-container-org233b8b9" class="outline-4">
+<h4 id="org233b8b9">Rete residua</h4>
+<div class="outline-text-4" id="text-org233b8b9">
 <p>
 Data una rete di flusso \(G=(V, E, s, t, c)\) e un flusso \(f\) su \(G\),
 possiamo costruire una <b><b>rete residua</b></b> \(G_f=(V, E_f, s, t, c_f)\) tale
@@ -229,9 +229,9 @@ per cui:
 </p>
 </div>
 </div>
-<div id="outline-container-orgc7a368a" class="outline-4">
-<h4 id="orgc7a368a">Lemma</h4>
-<div class="outline-text-4" id="text-orgc7a368a">
+<div id="outline-container-org930d2db" class="outline-4">
+<h4 id="org930d2db">Lemma</h4>
+<div class="outline-text-4" id="text-org930d2db">
 <p>
 Lemma: Se \(f\) e' un flusso in \(G\) e \(g\) e' un flusso in \(G_f\), allora
 \(f+g\) e' un flusso in \(G\).
@@ -274,9 +274,9 @@ Vincolo sulla capacita':
 </div>
 </div>
 </div>
-<div id="outline-container-org238c83a" class="outline-3">
-<h3 id="org238c83a">Flusso Aggiuntivo - Ford Fulkerson</h3>
-<div class="outline-text-3" id="text-org238c83a">
+<div id="outline-container-orgbb769d7" class="outline-3">
+<h3 id="orgbb769d7">Flusso Aggiuntivo - Ford Fulkerson</h3>
+<div class="outline-text-3" id="text-orgbb769d7">
 <p>
 Come trovare un flusso aggiuntivo? Una soluzione potrebbe essere (1)
 prendere un cammino qualsiasi nella rete residua. (2) Si considera la
@@ -307,13 +307,13 @@ Ford-Fulkerson:
 </div>
 </div>
 </div>
-<div id="outline-container-orgd1b10c4" class="outline-3">
-<h3 id="orgd1b10c4">Dimostrazione formale</h3>
-<div class="outline-text-3" id="text-orgd1b10c4">
+<div id="outline-container-org7820678" class="outline-3">
+<h3 id="org7820678">Dimostrazione formale</h3>
+<div class="outline-text-3" id="text-org7820678">
 </div>
-<div id="outline-container-orgd855cf7" class="outline-4">
-<h4 id="orgd855cf7">Taglio</h4>
-<div class="outline-text-4" id="text-orgd855cf7">
+<div id="outline-container-org65e91f7" class="outline-4">
+<h4 id="org65e91f7">Taglio</h4>
+<div class="outline-text-4" id="text-org65e91f7">
 <p>
 Un <b><b>taglio</b></b> \((S, T)\) della rete di flusso \(G=(V, E< s, t, c)\) e' una
 partizione di \(V\) in due sottoinsiemi disgiunti \(S, T\) tali che:
@@ -325,9 +325,9 @@ partizione di \(V\) in due sottoinsiemi disgiunti \(S, T\) tali che:
 </p>
 </div>
 </div>
-<div id="outline-container-org6b425fd" class="outline-4">
-<h4 id="org6b425fd">Capacita'</h4>
-<div class="outline-text-4" id="text-org6b425fd">
+<div id="outline-container-org9b84d3f" class="outline-4">
+<h4 id="org9b84d3f">Capacita'</h4>
+<div class="outline-text-4" id="text-org9b84d3f">
 <p>
 La <b><b>capacita</b></b>' \(C(S, T)\) attraverso il taglio \(S, T\) e' pari a:
 </p>
@@ -337,9 +337,9 @@ La <b><b>capacita</b></b>' \(C(S, T)\) attraverso il taglio \(S, T\) e' pari a:
 </p>
 </div>
 </div>
-<div id="outline-container-org682ae31" class="outline-4">
-<h4 id="org682ae31">Flusso netto</h4>
-<div class="outline-text-4" id="text-org682ae31">
+<div id="outline-container-org01ac4db" class="outline-4">
+<h4 id="org01ac4db">Flusso netto</h4>
+<div class="outline-text-4" id="text-org01ac4db">
 <p>
 Se \(f\) e' un flusso in \(G\), il <b><b>flusso netto</b></b> \(F_f(S, T)\) attraverso \((S, T)\) e':
 </p>
@@ -349,9 +349,9 @@ Se \(f\) e' un flusso in \(G\), il <b><b>flusso netto</b></b> \(F_f(S, T)\) attr
 </p>
 </div>
 </div>
-<div id="outline-container-org2169393" class="outline-4">
-<h4 id="org2169393">Lemma</h4>
-<div class="outline-text-4" id="text-org2169393">
+<div id="outline-container-org90efafb" class="outline-4">
+<h4 id="org90efafb">Lemma</h4>
+<div class="outline-text-4" id="text-org90efafb">
 <p>
 Dato un flusso \(f\) e un taglio \((S, T)\), la quantità' di flusso \(F_f(S, T)\) che attraversa il taglio e' uguale a \(|f|\).
 </p>
@@ -369,9 +369,9 @@ Dim:
 </ul>
 </div>
 </div>
-<div id="outline-container-org6ac2bae" class="outline-4">
-<h4 id="org6ac2bae">Lemma</h4>
-<div class="outline-text-4" id="text-org6ac2bae">
+<div id="outline-container-org287ae89" class="outline-4">
+<h4 id="org287ae89">Lemma</h4>
+<div class="outline-text-4" id="text-org287ae89">
 <p>
 Il <b><b>flusso massimo</b></b> e' limitato superiormente dalla capacita' del taglio <b><b>minimo</b></b>, ovvero il taglio la cui capacita' e' minore fra tutti i tagli.
 </p>
@@ -394,9 +394,9 @@ Il flusso che attraversa un taglio e' uguale al valore del flusso
 </p>
 </div>
 </div>
-<div id="outline-container-orgbb1b79f" class="outline-4">
-<h4 id="orgbb1b79f">Lemma</h4>
-<div class="outline-text-4" id="text-orgbb1b79f">
+<div id="outline-container-org66859a2" class="outline-4">
+<h4 id="org66859a2">Lemma</h4>
+<div class="outline-text-4" id="text-org66859a2">
 <p>
 Le seguenti tre affermazioni sono equivalenti:
 </p>
@@ -429,13 +429,13 @@ flusso che soddisfa \(|f|=C(S, T)\) deve essere massimo.</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org174d518" class="outline-3">
-<h3 id="org174d518">Limite superiore Complessità</h3>
-<div class="outline-text-3" id="text-org174d518">
+<div id="outline-container-org49df506" class="outline-3">
+<h3 id="org49df506">Limite superiore Complessità</h3>
+<div class="outline-text-3" id="text-org49df506">
 </div>
-<div id="outline-container-orgbf5d1eb" class="outline-4">
-<h4 id="orgbf5d1eb">Ford-Fulkerson</h4>
-<div class="outline-text-4" id="text-orgbf5d1eb">
+<div id="outline-container-orgae4335f" class="outline-4">
+<h4 id="orgae4335f">Ford-Fulkerson</h4>
+<div class="outline-text-4" id="text-orgae4335f">
 <p>
 Se le capacità sono intere, l'algoritmo di Ford-Fulkerson ha
 complessità \(O((V+E)|f*|)\) (liste) o \(O(V^2|f*|)\) (matrice).
@@ -451,9 +451,9 @@ o \(O(V^2)\).
 </p>
 </div>
 </div>
-<div id="outline-container-orgb981e56" class="outline-4">
-<h4 id="orgb981e56">Edmonds e Karp</h4>
-<div class="outline-text-4" id="text-orgb981e56">
+<div id="outline-container-orgde46867" class="outline-4">
+<h4 id="orgde46867">Edmonds e Karp</h4>
+<div class="outline-text-4" id="text-orgde46867">
 <p>
 Se le capacita' della rete sono intere, l'algoritmo di Edmonds e Karp
 ha complessità \(O(VE^2)\).
@@ -480,9 +480,9 @@ slides.</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org4a2a5cd" class="outline-3">
-<h3 id="org4a2a5cd">Problema - Job Assignment</h3>
-<div class="outline-text-3" id="text-org4a2a5cd">
+<div id="outline-container-org1faf9aa" class="outline-3">
+<h3 id="org1faf9aa">Problema - Job Assignment</h3>
+<div class="outline-text-3" id="text-org1faf9aa">
 <p>
 Un insieme \(J\) contiene \(n\) job. Un insieme \(W\) contiene \(m\)
 worker. Una relazione \(R\subseteq J \times W\), tale che \((j, w)\in R\)
