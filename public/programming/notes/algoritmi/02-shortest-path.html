@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="algoritmi.html">Algoritmi</a> &gt;
 </p>
-<div id="outline-container-orgd8908f5" class="outline-2">
-<h2 id="orgd8908f5">Shortest Path</h2>
-<div class="outline-text-2" id="text-orgd8908f5">
+<div id="outline-container-orgd976461" class="outline-2">
+<h2 id="orgd976461">Shortest Path</h2>
+<div class="outline-text-2" id="text-orgd976461">
 <p>
 Dato un grafo orientato \(G=(V, E)\), un nodo sorgente s e una funzione
 di peso \(w: E \rightarrow R\), trovare un cammino \(p=<v_1, v_2, ...,
@@ -85,9 +85,9 @@ v_k>\) con \(k>1\) con costo minimo. Il costo e' dato da
 \(w(p)=\sum_{i=2}^k w(v_{i-1}, v_i)\).
 </p>
 </div>
-<div id="outline-container-orgd39165f" class="outline-3">
-<h3 id="orgd39165f">Sorgente singola</h3>
-<div class="outline-text-3" id="text-orgd39165f">
+<div id="outline-container-org8ce5b2a" class="outline-3">
+<h3 id="org8ce5b2a">Sorgente singola</h3>
+<div class="outline-text-3" id="text-org8ce5b2a">
 <p>
 Definiamo l'albero dei cammini minimi l'albero di copertura radicato
 in \(s\) avente un cammino da \(s\) a tutti i nodi raggiungibili da
@@ -97,9 +97,9 @@ valori \(d[u]\) rappresentano il costo del cammino da \(s\) a \(u\) in \(T\).
 </p>
 </div>
 </div>
-<div id="outline-container-orgb223b60" class="outline-3">
-<h3 id="orgb223b60">Teorema di Bellman</h3>
-<div class="outline-text-3" id="text-orgb223b60">
+<div id="outline-container-orgbe0d4ad" class="outline-3">
+<h3 id="orgbe0d4ad">Teorema di Bellman</h3>
+<div class="outline-text-3" id="text-orgbe0d4ad">
 <p>
 Una soluzione ammissibile \(T\) e' ottima se e solo se:
 </p>
@@ -116,9 +116,9 @@ che e' assurdo.
 </p>
 </div>
 </div>
-<div id="outline-container-org6ecd430" class="outline-3">
-<h3 id="org6ecd430">Algoritmo Generico</h3>
-<div class="outline-text-3" id="text-org6ecd430">
+<div id="outline-container-org13cece8" class="outline-3">
+<h3 id="org13cece8">Algoritmo Generico</h3>
+<div class="outline-text-3" id="text-org13cece8">
 <div class="org-src-container">
 <pre class="src src-nil">shortestPath(Graph G, Node s)
   DataStructure S = DataStructure(); S.add(s)
@@ -138,9 +138,9 @@ che e' assurdo.
 </pre>
 </div>
 </div>
-<div id="outline-container-org37fb99d" class="outline-4">
-<h4 id="org37fb99d">Implementazione con Priority Queue</h4>
-<div class="outline-text-4" id="text-org37fb99d">
+<div id="outline-container-org0e06afe" class="outline-4">
+<h4 id="org0e06afe">Implementazione con Priority Queue</h4>
+<div class="outline-text-4" id="text-org0e06afe">
 <div class="org-src-container">
 <pre class="src src-nil">shortestPath(Graph G, Node s)
   DataStructure Q = PriorityQueue(); Q.insert(s, 0)
@@ -171,9 +171,9 @@ Costo computazionale con priority queue basata su:
 </ul>
 </div>
 </div>
-<div id="outline-container-org9b69c69" class="outline-4">
-<h4 id="org9b69c69">Coda - Bellam-Ford-Moore</h4>
-<div class="outline-text-4" id="text-org9b69c69">
+<div id="outline-container-org1a409b1" class="outline-4">
+<h4 id="org1a409b1">Coda - Bellam-Ford-Moore</h4>
+<div class="outline-text-4" id="text-org1a409b1">
 <p>
 Computazionalmente più pesante di Dijkstra ma funziona anche con archi
 di peso negativo.
@@ -201,9 +201,9 @@ Costo: \(O(nm)\).
 </p>
 </div>
 </div>
-<div id="outline-container-orga973467" class="outline-4">
-<h4 id="orga973467">Casi speciali - DAG</h4>
-<div class="outline-text-4" id="text-orga973467">
+<div id="outline-container-orgaf96d4b" class="outline-4">
+<h4 id="orgaf96d4b">Casi speciali - DAG</h4>
+<div class="outline-text-4" id="text-orgaf96d4b">
 <p>
 I cammini minimi di un DAG sono sempre ben definiti; anche in presenza di pesi negativi, non esistono cicli negativi. E' possibile rilassare gli archi in ordine topologico, una volta sola.
 </p>
@@ -244,9 +244,9 @@ Riassunto:
 </div>
 </div>
 </div>
-<div id="outline-container-orgc6f8fe6" class="outline-3">
-<h3 id="orgc6f8fe6">Sorgente multipla</h3>
-<div class="outline-text-3" id="text-orgc6f8fe6">
+<div id="outline-container-org911644d" class="outline-3">
+<h3 id="org911644d">Sorgente multipla</h3>
+<div class="outline-text-3" id="text-org911644d">
 <p>
 Posso ripetere gli algoritmi precedenti più volte.
 </p>
@@ -258,9 +258,9 @@ Posso ripetere gli algoritmi precedenti più volte.
 </ul>
 </div>
 </div>
-<div id="outline-container-org60bfb1e" class="outline-3">
-<h3 id="org60bfb1e">Floyd-Warshall</h3>
-<div class="outline-text-3" id="text-org60bfb1e">
+<div id="outline-container-orgeb037e9" class="outline-3">
+<h3 id="orgeb037e9">Floyd-Warshall</h3>
+<div class="outline-text-3" id="text-orgeb037e9">
 <p>
 Sia \(k\) un valore in \(\{ 0,...,n \}\). Diciamo che un cammino
 \(p_{xy}^k\) e' un cammino minimo k-vincolato fra \(x\) e \(y\) se esso ha
@@ -278,9 +278,9 @@ min(d^{k-1}[x][y], d^{k-1}[x][k] + d^{k-1}[k][y]) & k > 0
 \end{cases}\]
 </p>
 </div>
-<div id="outline-container-orge4c5f02" class="outline-4">
-<h4 id="orge4c5f02">Chiusura transitiva</h4>
-<div class="outline-text-4" id="text-orge4c5f02">
+<div id="outline-container-orgac3dc82" class="outline-4">
+<h4 id="orgac3dc82">Chiusura transitiva</h4>
+<div class="outline-text-4" id="text-orgac3dc82">
 <p>
 La chiusura transitiva \(G*=(V, E*)\) di un grafo \(G=(V, E)\) e' il grafo
 orientato tale che \((u, v)\in E*\) se e solo se esiste un cammino da

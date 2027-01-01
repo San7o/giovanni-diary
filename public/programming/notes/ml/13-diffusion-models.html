@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-orga9bbe0f" class="outline-2">
-<h2 id="orga9bbe0f">Diffusion Models</h2>
-<div class="outline-text-2" id="text-orga9bbe0f">
+<div id="outline-container-org0036805" class="outline-2">
+<h2 id="org0036805">Diffusion Models</h2>
+<div class="outline-text-2" id="text-org0036805">
 <p>
 To recap, generative models train a generator \(G\) from latent space to
 data space and approximate the real data distribution. Variational
@@ -88,9 +88,9 @@ Gaussian noise and generates a data point in order to fool the
 discriminator.
 </p>
 </div>
-<div id="outline-container-org7033c21" class="outline-3">
-<h3 id="org7033c21">Denoising diffusion</h3>
-<div class="outline-text-3" id="text-org7033c21">
+<div id="outline-container-org00b3167" class="outline-3">
+<h3 id="org00b3167">Denoising diffusion</h3>
+<div class="outline-text-3" id="text-org00b3167">
 <p>
 Denoising diffusion models consists of two processes:
 </p>
@@ -111,9 +111,9 @@ depends only on the state attained in the previous event.
 </p>
 </div>
 </div>
-<div id="outline-container-org1e8de22" class="outline-3">
-<h3 id="org1e8de22">Forward Process</h3>
-<div class="outline-text-3" id="text-org1e8de22">
+<div id="outline-container-orgf1bba65" class="outline-3">
+<h3 id="orgf1bba65">Forward Process</h3>
+<div class="outline-text-3" id="text-orgf1bba65">
 <p>
 A forward process gradually adds noise to the images over \(T\) timesteps.
 </p>
@@ -176,9 +176,9 @@ A backward (denoising) process has the form:
 </p>
 </div>
 </div>
-<div id="outline-container-org2727892" class="outline-3">
-<h3 id="org2727892">Generation Process</h3>
-<div class="outline-text-3" id="text-org2727892">
+<div id="outline-container-org040b48d" class="outline-3">
+<h3 id="org040b48d">Generation Process</h3>
+<div class="outline-text-3" id="text-org040b48d">
 <p>
 Given that \(q(x_T)\approx N(0, I)\), a sample is \(x_T\sim N(0, I)\) and
 iteratively \(x_{t-1}=q(x_{t-1}|x_t)\). Through Bayes theorem,
@@ -199,9 +199,9 @@ Hence, we need to find the parameters \(\theta\) that approximate \(p(x_{t-1}|x_
 </p>
 </div>
 </div>
-<div id="outline-container-org76e5602" class="outline-3">
-<h3 id="org76e5602">Noising schedule</h3>
-<div class="outline-text-3" id="text-org76e5602">
+<div id="outline-container-orge71db1d" class="outline-3">
+<h3 id="orge71db1d">Noising schedule</h3>
+<div class="outline-text-3" id="text-orge71db1d">
 <p>
 We can control the variance of the forward diffusion and reverse
 denoising processes respectively. Often a linear schedule is used for
@@ -215,9 +215,9 @@ by minimizing the variance of the training objective.
 </p>
 </div>
 </div>
-<div id="outline-container-orga7d71d2" class="outline-3">
-<h3 id="orga7d71d2">Connection to VAE, GANs</h3>
-<div class="outline-text-3" id="text-orga7d71d2">
+<div id="outline-container-orgcc6d32e" class="outline-3">
+<h3 id="orgcc6d32e">Connection to VAE, GANs</h3>
+<div class="outline-text-3" id="text-orgcc6d32e">
 <ul class="org-ul">
 <li>Latent variables have the same dimensionality of data.</li>
 <li>The same model is applied across different timesteps.</li>
@@ -225,9 +225,9 @@ by minimizing the variance of the training objective.
 </ul>
 </div>
 </div>
-<div id="outline-container-org065f979" class="outline-3">
-<h3 id="org065f979">Training Parametrisation</h3>
-<div class="outline-text-3" id="text-org065f979">
+<div id="outline-container-orgf0aeb75" class="outline-3">
+<h3 id="orgf0aeb75">Training Parametrisation</h3>
+<div class="outline-text-3" id="text-orgf0aeb75">
 <p>
 We can train the model in a similar fashion as VAE, with a Variational Upper Bound:
 </p>
@@ -298,9 +298,9 @@ The choice of the architecture is free. For images use U-NET.
 </p>
 </div>
 </div>
-<div id="outline-container-orgf8201ed" class="outline-3">
-<h3 id="orgf8201ed">U-NET</h3>
-<div class="outline-text-3" id="text-orgf8201ed">
+<div id="outline-container-orgcb7b82a" class="outline-3">
+<h3 id="orgcb7b82a">U-NET</h3>
+<div class="outline-text-3" id="text-orgcb7b82a">
 <p>
 The U-NET architecture contains two paths.
 </p>
@@ -325,9 +325,9 @@ for this reason it can accept image of any size.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org57b91d0" class="outline-3">
-<h3 id="org57b91d0">Generative Trilemma</h3>
-<div class="outline-text-3" id="text-org57b91d0">
+<div id="outline-container-orge94468e" class="outline-3">
+<h3 id="orge94468e">Generative Trilemma</h3>
+<div class="outline-text-3" id="text-orge94468e">
 <p>
 Often fast sampling, mode coverage / diversity and high quality
 samples are difficult to coexist together.
@@ -344,9 +344,9 @@ quality samples but not fast sampling.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org59cb3b9" class="outline-3">
-<h3 id="org59cb3b9">Diffusion GANs</h3>
-<div class="outline-text-3" id="text-org59cb3b9">
+<div id="outline-container-orgd136a76" class="outline-3">
+<h3 id="orgd136a76">Diffusion GANs</h3>
+<div class="outline-text-3" id="text-orgd136a76">
 <p>
 Generative denoising diffusion models typically assume that the
 denoising distribution can be modeled by a Gaussian distribution. This
@@ -368,9 +368,9 @@ Compared to a one-shot GAN generator:
 <li>Better training stability</li>
 </ul>
 </div>
-<div id="outline-container-org8eb8cf9" class="outline-4">
-<h4 id="org8eb8cf9">Distillation</h4>
-<div class="outline-text-4" id="text-org8eb8cf9">
+<div id="outline-container-org9aa6eab" class="outline-4">
+<h4 id="org9aa6eab">Distillation</h4>
+<div class="outline-text-4" id="text-org9aa6eab">
 <p>
 Distill a deterministic DDIM (Denoising Diffusion Implicit Model)
 sampler to the same model architecture. At each stage, a <span class="underline">student</span>
@@ -382,9 +382,9 @@ method allows to "skip" some stages in order to speedup computation.
 </div>
 </div>
 </div>
-<div id="outline-container-org429676e" class="outline-3">
-<h3 id="org429676e">Latent-space diffusion models</h3>
-<div class="outline-text-3" id="text-org429676e">
+<div id="outline-container-org7433f31" class="outline-3">
+<h3 id="org7433f31">Latent-space diffusion models</h3>
+<div class="outline-text-3" id="text-org7433f31">
 <p>
 The distribution of latent embeddings is close to Normal distribution,
 giving simpler denoising and faster synthesis. They allow augmented
@@ -392,9 +392,9 @@ latent space and tailored autoencoders (graphs, text. 3D data, etc).
 </p>
 </div>
 </div>
-<div id="outline-container-org65d3e2e" class="outline-3">
-<h3 id="org65d3e2e">Text-to-image: CLIP (OpenAI)</h3>
-<div class="outline-text-3" id="text-org65d3e2e">
+<div id="outline-container-org1e28493" class="outline-3">
+<h3 id="org1e28493">Text-to-image: CLIP (OpenAI)</h3>
+<div class="outline-text-3" id="text-org1e28493">
 <p>
 Jointly train a text encoder and an image encoder. Training by
 maximising the similarity between embeddings of (text, image)
@@ -402,9 +402,9 @@ pairs. The resuling space has semantics for both images and text.
 </p>
 </div>
 </div>
-<div id="outline-container-org2e479ef" class="outline-3">
-<h3 id="org2e479ef">Diffusion usages</h3>
-<div class="outline-text-3" id="text-org2e479ef">
+<div id="outline-container-org08bd69c" class="outline-3">
+<h3 id="org08bd69c">Diffusion usages</h3>
+<div class="outline-text-3" id="text-org08bd69c">
 <ul class="org-ul">
 <li>super resolution</li>
 <li>image-to-image (color a black and white image, extend and image's borders)</li>
