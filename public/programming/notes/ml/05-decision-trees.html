@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-org99d63d0" class="outline-2">
-<h2 id="org99d63d0">Decision Trees</h2>
-<div class="outline-text-2" id="text-org99d63d0">
+<div id="outline-container-org9c65621" class="outline-2">
+<h2 id="org9c65621">Decision Trees</h2>
+<div class="outline-text-2" id="text-org9c65621">
 <p>
 Decision trees are simple, intuitive and powerful supervised learning
 algorithms used for both classification and regression. They make
@@ -97,9 +97,9 @@ Given a training dataset, we need to learn:
 <li>what value of that attribute to use for splitting</li>
 </ul>
 </div>
-<div id="outline-container-org4989c2f" class="outline-3">
-<h3 id="org4989c2f">Classification and Regression</h3>
-<div class="outline-text-3" id="text-org4989c2f">
+<div id="outline-container-org0309743" class="outline-3">
+<h3 id="org0309743">Classification and Regression</h3>
+<div class="outline-text-3" id="text-org0309743">
 <p>
 Training examples that fall into the region \(R_m\)
 \[\{ (x^{m_1}, t^{m_1}),...,(x^{m_k}, t^{m_k}) \}\]
@@ -133,9 +133,9 @@ the set of labels in the region, i.e.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org8adef75" class="outline-3">
-<h3 id="org8adef75">Train a decision tree</h3>
-<div class="outline-text-3" id="text-org8adef75">
+<div id="outline-container-orgd54b132" class="outline-3">
+<h3 id="orgd54b132">Train a decision tree</h3>
+<div class="outline-text-3" id="text-orgd54b132">
 <p>
 We want to find a simple tree that explains data well. A good enough
 approach would be to use a greedy heuristic: start with an empty
@@ -147,9 +147,9 @@ the best attributes.
 We will now discuss three ways to decide which split is the best.
 </p>
 </div>
-<div id="outline-container-org1015163" class="outline-4">
-<h4 id="org1015163">Accuracy Gain</h4>
-<div class="outline-text-4" id="text-org1015163">
+<div id="outline-container-org9cfa48a" class="outline-4">
+<h4 id="org9cfa48a">Accuracy Gain</h4>
+<div class="outline-text-4" id="text-org9cfa48a">
 <p>
 A <span class="underline">gain</span> is defined based on change in some criteria before and after
 a split. Let us define <span class="underline">accuracy gain</span>.
@@ -177,9 +177,9 @@ another possibility inspired by information theory.
 </p>
 </div>
 </div>
-<div id="outline-container-org565c79a" class="outline-4">
-<h4 id="org565c79a">Basic of information theory and entropy</h4>
-<div class="outline-text-4" id="text-org565c79a">
+<div id="outline-container-org772bc78" class="outline-4">
+<h4 id="org772bc78">Basic of information theory and entropy</h4>
+<div class="outline-text-4" id="text-org772bc78">
 <p>
 Which coin result is more uncertain between those two?
 </p>
@@ -226,9 +226,9 @@ Entropy can be a better option than accuracy gain to measure certainty.
 </p>
 </div>
 </div>
-<div id="outline-container-org3968e9c" class="outline-4">
-<h4 id="org3968e9c">Information Gain</h4>
-<div class="outline-text-4" id="text-org3968e9c">
+<div id="outline-container-org447ed17" class="outline-4">
+<h4 id="org447ed17">Information Gain</h4>
+<div class="outline-text-4" id="text-org447ed17">
 <p>
 Information Gain measures the expected reduction in entropy. It is defined as
 </p>
@@ -245,9 +245,9 @@ The feature and the corresponding value with the highest information gain will b
 </p>
 </div>
 </div>
-<div id="outline-container-orgc0387e1" class="outline-4">
-<h4 id="orgc0387e1">Gini index</h4>
-<div class="outline-text-4" id="text-orgc0387e1">
+<div id="outline-container-org9f946e1" class="outline-4">
+<h4 id="org9f946e1">Gini index</h4>
+<div class="outline-text-4" id="text-org9f946e1">
 <p>
 Gini Index is another widely used metric for choosing a good split in
 decision trees.  The Gini index measures the "impurity" (or
@@ -265,9 +265,9 @@ having misclassificaiton</li>
 </div>
 </div>
 </div>
-<div id="outline-container-orgaa28643" class="outline-3">
-<h3 id="orgaa28643">Overfitting</h3>
-<div class="outline-text-3" id="text-orgaa28643">
+<div id="outline-container-orgfb7b0b8" class="outline-3">
+<h3 id="orgfb7b0b8">Overfitting</h3>
+<div class="outline-text-3" id="text-orgfb7b0b8">
 <ul class="org-ul">
 <li>decision trees have a structure that is determined by the data</li>
 <li>as a result they are flexible and can easily fit the training set,
@@ -277,9 +277,9 @@ leath node (<span class="underline">pruning</span>)</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgd8609e9" class="outline-3">
-<h3 id="orgd8609e9">Limitations</h3>
-<div class="outline-text-3" id="text-orgd8609e9">
+<div id="outline-container-org80f167c" class="outline-3">
+<h3 id="org80f167c">Limitations</h3>
+<div class="outline-text-3" id="text-org80f167c">
 <ul class="org-ul">
 <li>you have exponentially less data al lower levels</li>
 <li>a large tree can overfit the data</li>
@@ -294,9 +294,9 @@ gain.
 </p>
 </div>
 </div>
-<div id="outline-container-orgf49e111" class="outline-3">
-<h3 id="orgf49e111">Comparison to KNN</h3>
-<div class="outline-text-3" id="text-orgf49e111">
+<div id="outline-container-orgd3bfb60" class="outline-3">
+<h3 id="orgd3bfb60">Comparison to KNN</h3>
+<div class="outline-text-3" id="text-orgd3bfb60">
 <p>
 Advantages and Decision Trees over KNN
 </p>
@@ -337,9 +337,9 @@ Disadvantages:
 </div>
 </div>
 </div>
-<div id="outline-container-org896aa09" class="outline-2">
-<h2 id="org896aa09">Improvement to decision trees: Random Forests</h2>
-<div class="outline-text-2" id="text-org896aa09">
+<div id="outline-container-org0a7aa43" class="outline-2">
+<h2 id="org0a7aa43">Improvement to decision trees: Random Forests</h2>
+<div class="outline-text-2" id="text-org0a7aa43">
 <p>
 <span class="underline">Bootstrapping</span> is a resampling technique that involves repeatedly
 drawing samples from the dataset with replacement (the same element
