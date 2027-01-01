@@ -75,9 +75,9 @@
 <p>
 <a href="../../../index.html">Giovanni's Diary</a> &gt; <a href="../../../subjects.html">Subjects</a> &gt; <a href="../../programming.html">Programming</a> &gt; <a href="../notes.html">Notes</a> &gt; <a href="intro-to-machine-learning.html">Intro to Machine Learning</a> &gt;
 </p>
-<div id="outline-container-orgb76ef63" class="outline-2">
-<h2 id="orgb76ef63">Regularization</h2>
-<div class="outline-text-2" id="text-orgb76ef63">
+<div id="outline-container-orge102493" class="outline-2">
+<h2 id="orge102493">Regularization</h2>
+<div class="outline-text-2" id="text-orge102493">
 <p>
 A recap on model based machine learning:
 </p>
@@ -104,9 +104,9 @@ A recap on model based machine learning:
 <li>repeat: pick a dimension and move a small amount towards the opposite of the derivative</li>
 </ul>
 </div>
-<div id="outline-container-orgd02683f" class="outline-3">
-<h3 id="orgd02683f">Regularizer</h3>
-<div class="outline-text-3" id="text-orgd02683f">
+<div id="outline-container-orgbe00b41" class="outline-3">
+<h3 id="orgbe00b41">Regularizer</h3>
+<div class="outline-text-3" id="text-orgbe00b41">
 <p>
 A <span class="underline">regularizer</span> is an additional criterion to the loss function to make sure that we do not <span class="underline">overfit</span>
 \[argmin_{w, b}\sum_{i=1}^nloss(yy')+\lambda regularizer(w, b)\]
@@ -127,9 +127,9 @@ So, how do we encourage small weights or penalize large weights?
 </p>
 </div>
 </div>
-<div id="outline-container-org410c92e" class="outline-3">
-<h3 id="org410c92e">Common regularizers</h3>
-<div class="outline-text-3" id="text-org410c92e">
+<div id="outline-container-org32cf441" class="outline-3">
+<h3 id="org32cf441">Common regularizers</h3>
+<div class="outline-text-3" id="text-org32cf441">
 <p>
 Sum of the weights
 \[r(w, b)=\sum |w_j|\]
@@ -147,9 +147,9 @@ In general, we can call this formula <span class="underline">p-norm</span> or \(
 </p>
 </div>
 </div>
-<div id="outline-container-org724fb3a" class="outline-3">
-<h3 id="org724fb3a">Using Gradient Descent</h3>
-<div class="outline-text-3" id="text-org724fb3a">
+<div id="outline-container-org7ae62e1" class="outline-3">
+<h3 id="org7ae62e1">Using Gradient Descent</h3>
+<div class="outline-text-3" id="text-org7ae62e1">
 <p>
 Example using 2-norm:
 \[argmin_{w, b}\sum_{i=1}^n exp(-y_i(wx_i+b))+\frac{\lambda}{2}||w||^2\]
@@ -162,9 +162,9 @@ Note that gradient descent is not the only minimization method.
 </p>
 </div>
 </div>
-<div id="outline-container-orgeb80492" class="outline-3">
-<h3 id="orgeb80492">Logistic Regression</h3>
-<div class="outline-text-3" id="text-orgeb80492">
+<div id="outline-container-orgcf86222" class="outline-3">
+<h3 id="orgcf86222">Logistic Regression</h3>
+<div class="outline-text-3" id="text-orgcf86222">
 <p>
 Log loss or binary cross-entropy loss
 \[L(w) = -\sum_{i=1}^n [y_i\log(\hat{y_i})+(1-y_i)\log(1-\hat{y_i})]\]
