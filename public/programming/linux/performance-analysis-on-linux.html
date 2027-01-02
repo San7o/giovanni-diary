@@ -43,9 +43,9 @@
 <p>
 <a href="../../index.html">Giovanni's Diary</a> &gt; <a href="../../subjects.html">Subjects</a> &gt; <a href="../programming.html">Programming</a> &gt; <a href="linux.html">Linux</a> &gt; <a href="notes.html">Notes</a> &gt;
 </p>
-<div id="outline-container-org9d65d16" class="outline-2">
-<h2 id="org9d65d16">Performance analysis on Linux</h2>
-<div class="outline-text-2" id="text-org9d65d16">
+<div id="outline-container-org3a09dbd" class="outline-2">
+<h2 id="org3a09dbd">Performance analysis on Linux</h2>
+<div class="outline-text-2" id="text-org3a09dbd">
 <p>
 In this document I will discuss several method to analyze the
 performance of a process on a Linux system. This page will be
@@ -53,9 +53,9 @@ incrementally updated as I get more experience over time, with the aim
 to be a useful resource to everyone.
 </p>
 </div>
-<div id="outline-container-org2736086" class="outline-3">
-<h3 id="org2736086">Introduction</h3>
-<div class="outline-text-3" id="text-org2736086">
+<div id="outline-container-orgcc61b75" class="outline-3">
+<h3 id="orgcc61b75">Introduction</h3>
+<div class="outline-text-3" id="text-orgcc61b75">
 <p>
 Consider the following problem: given a native application, I want to
 know which parts or functions are impacting performance the most so
@@ -78,9 +78,9 @@ in the following chapters.
 </p>
 </div>
 </div>
-<div id="outline-container-org482ce86" class="outline-3">
-<h3 id="org482ce86">Perf</h3>
-<div class="outline-text-3" id="text-org482ce86">
+<div id="outline-container-org68e42ff" class="outline-3">
+<h3 id="org68e42ff">Perf</h3>
+<div class="outline-text-3" id="text-org68e42ff">
 <p>
 Perf is incredibly powerful tool for retrieving performance data on a
 Linux system. The userspace tool is maintained in the kernel source
@@ -135,7 +135,7 @@ will see something like this:
 </p>
 
 
-<div id="org25ee50e" class="figure">
+<div id="orgb186227" class="figure">
 <p><img src="../../ephemeris/images/perf-report.png" alt="perf-report.png" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 1: </span>perf report output</p>
@@ -149,7 +149,7 @@ more time to run.
 </p>
 
 
-<div id="org2bab901" class="figure">
+<div id="org5a56a6a" class="figure">
 <p><img src="../../ephemeris/images/perf-report-asm.png" alt="perf-report-asm.png" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 2: </span>assembly instructions and their usage</p>
@@ -162,9 +162,9 @@ examples</a> from Brendan Gregg. You should also check out his <a href="https://
 pages</a> and his <a href="https://www.brendangregg.com/blog/index.html">blog</a>, he is an expert on performance analysis.
 </p>
 </div>
-<div id="outline-container-org0207a44" class="outline-4">
-<h4 id="org0207a44">Flamegraphs</h4>
-<div class="outline-text-4" id="text-org0207a44">
+<div id="outline-container-orgc6c5953" class="outline-4">
+<h4 id="orgc6c5953">Flamegraphs</h4>
+<div class="outline-text-4" id="text-orgc6c5953">
 <p>
 Flamegraphs are a different and more intuitive visualization of the
 same data: functions are represented as boxes and the width of the box
@@ -188,16 +188,16 @@ flamegraph.pl out.kern_folded &gt; kernel.svg
 </div>
 
 
-<div id="orgb9408b4" class="figure">
+<div id="org81e38a7" class="figure">
 <p><img src="../../ephemeris/images/perf-flame-graph.svg" alt="perf-flame-graph.svg" class="org-svg" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 3: </span>example flame graph</p>
 </div>
 </div>
 </div>
-<div id="outline-container-orge077638" class="outline-4">
-<h4 id="orge077638">Hotspot</h4>
-<div class="outline-text-4" id="text-orge077638">
+<div id="outline-container-org08a09d2" class="outline-4">
+<h4 id="org08a09d2">Hotspot</h4>
+<div class="outline-text-4" id="text-org08a09d2">
 <p>
 There are various GUI applications to visualize perf data. One
 good example if <a href="https://github.com/KDAB/hotspot">Hotspot</a> which shows you flame graphs and a
@@ -205,7 +205,7 @@ timeline. It is really easy to play around, check it out.
 </p>
 
 
-<div id="orge0b1598" class="figure">
+<div id="org6c6e9f0" class="figure">
 <p><img src="../../ephemeris/images/perf-hotspot.png" alt="perf-hotspot.png" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 4: </span>hotspot screenshot</p>
@@ -213,9 +213,9 @@ timeline. It is really easy to play around, check it out.
 </div>
 </div>
 </div>
-<div id="outline-container-orgebdfec8" class="outline-3">
-<h3 id="orgebdfec8">Valgrind + kcachegrind</h3>
-<div class="outline-text-3" id="text-orgebdfec8">
+<div id="outline-container-org4716445" class="outline-3">
+<h3 id="org4716445">Valgrind + kcachegrind</h3>
+<div class="outline-text-3" id="text-org4716445">
 <p>
 Valgrind is another powerful program for debugging and profiling Linux
 executables. In the context of profiling, you can use the callgrind
@@ -232,16 +232,16 @@ Then you can use a GUI tool like <a href="https://github.com/KDE/kcachegrind">kc
 </p>
 
 
-<div id="org76e55c9" class="figure">
+<div id="org9507f00" class="figure">
 <p><img src="../../ephemeris/images/kcallgrind.png" alt="kcallgrind.png" align="center" width="600px" />
 </p>
 <p><span class="figure-number">Figure 5: </span>kcallgrind screenshot</p>
 </div>
 </div>
 </div>
-<div id="outline-container-orgb4120f8" class="outline-3">
-<h3 id="orgb4120f8">Conclusions</h3>
-<div class="outline-text-3" id="text-orgb4120f8">
+<div id="outline-container-org9f4e1f4" class="outline-3">
+<h3 id="org9f4e1f4">Conclusions</h3>
+<div class="outline-text-3" id="text-org9f4e1f4">
 <p>
 We have seen a few solutions to get performance information of our
 program. If you have any suggestion or comments about the page, please
